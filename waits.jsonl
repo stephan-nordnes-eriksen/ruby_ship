@@ -56,3 +56,9 @@
 {"time":"2026-12-22T23:00:34Z","kind":"check","ms":36922,"task":3,"action":"first run"}
 {"time":"2026-12-22T23:00:39Z","kind":"ci","ms":4979,"task":3,"action":"first run"}
 {"time":"2026-12-22T23:00:46Z","kind":"delivery","ms":7607,"task":3,"action":"first run"}
+{"time":"2026-12-22T23:01:00Z","kind":"git","ms":2827,"command":"git ls-files","calls":1,"call_ms":2827,"task":1,"action":"first run"}
+{"time":"2026-12-22T23:01:00Z","kind":"bash","ms":11991,"command":"perl","task":1,"action":"first run"}
+{"time":"2026-12-22T23:01:00Z","kind":"model","ms":34307,"task":1,"action":"first run"}
+{"time":"2026-12-22T23:01:00Z","kind":"bash","ms":12537,"command":"sed","calls":1,"call_ms":12537,"task":1,"action":"first run"}
+{"time":"2026-12-22T23:01:08Z","kind":"mcp","ms":9,"calls":1,"call_ms":9,"task":1,"action":"first run"}
+{"time":"2026-12-22T23:01:08Z","kind":"model","ms":8251,"task":1,"action":"first run"}

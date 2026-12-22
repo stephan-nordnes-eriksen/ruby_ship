@@ -2,7 +2,7 @@
   "id": 1,
   "description": "Review the whole repository for ways to modernise it. Start with an overview to identify the most worthwhile areas. Apply the safe changes and report the rest.",
   "title": "Modernise the whole repository",
-  "status": "active",
+  "status": "waiting",
   "tags": [
     "modernise",
     "refactor",
@@ -11,6 +11,9 @@
   "agent": "default",
   "responsible": "demo",
   "auto_start": true,
+  "annotations": [
+    "Question: The work is committed on tm/1, but tm sees six changed files that I did not edit. They are documentation files (.ri) of the bundled Linux Ruby 2.1. Each has a twin in git whose name differs only in upper and lower case, and the disk of this Mac can keep only one of the two. Thus git always shows a change, in each task of this repository. May I remove one file of each pair from git? The cost: `ri` in the bundled Linux Ruby loses six documentation entries. Ruby itself does not change."
+  ],
   "base": "origin/main",
   "base_commit": "e38d6c406151e7c558284f2e60f2cb2ced598388",
   "session": "100cc12b-ca49-42d7-aac0-b025fbfdf047",
@@ -19,8 +22,5 @@
     "name": "demo"
   },
   "created": "2026-12-22T22:48:25Z",
-  "modified": "2026-12-22T22:48:48Z",
-  "runtime": {
-    "pid": 46861
-  }
+  "modified": "2026-12-22T23:01:08Z"
 }
