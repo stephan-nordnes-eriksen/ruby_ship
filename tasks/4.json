@@ -1,0 +1,23 @@
+{
+  "id": 4,
+  "description": "README.md in the repository root gives two script names that do not exist. In the OSx section, change `auto_relink_dylib.rb` to `auto_relink_dylibs.rb` (the file is tools/auto_relink_dylibs.rb). In the TODO section, change `ruby\\_ship\\_compiler` to `ruby\\_ship\\_build` (the files are tools/ruby_ship_build.sh and .bat). Change nothing else. Keep the ASD-STE100 text style.",
+  "title": "Correct script names in README",
+  "status": "pending",
+  "tags": [
+    "docs",
+    "followup"
+  ],
+  "agent": "default",
+  "responsible": "demo",
+  "auto_start": true,
+  "blocked_by": [
+    3
+  ],
+  "created_by": {
+    "kind": "agent",
+    "name": "default",
+    "task": 3
+  },
+  "created": "2026-12-22T22:59:12Z",
+  "modified": "2026-12-22T22:59:12Z"
+}
