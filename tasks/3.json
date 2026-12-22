@@ -9,10 +9,11 @@
   ],
   "agent": "default",
   "responsible": "demo",
+  "auto_start": true,
   "created_by": {
     "kind": "user",
     "name": "demo"
   },
   "created": "2026-12-22T22:57:11Z",
-  "modified": "2026-12-22T22:57:11Z"
+  "modified": "2026-12-22T22:57:15Z"
 }
