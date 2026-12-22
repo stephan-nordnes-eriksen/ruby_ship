@@ -1,0 +1,22 @@
+{
+  "id": 5,
+  "description": "Replace the Ruby 2.1.2 and 2.3.1 binaries in bin/shipyard/{linux,darwin,win}_ruby with a supported Ruby. Read report.md of task 1 first (items 1 to 4 and 6 to 8). Recommended: build with .github/workflows/build.yml on each platform (Linux x86_64 and arm64, macOS arm64), publish one archive for each platform in GitHub Releases, and remove the binaries, freebsd_ruby and the testrb wrappers from git. Publishing a release and removing the binaries are decisions of the user: ask before you do them. Do not rewrite the git history. Update the version list in README.md.\n\n## Optional follow-up\n\nThis task is optional: the work is useful, but not necessary. If the con is more important than the pro, delete the task.\n\nPro: Users get a Ruby with security fixes that runs on current computers, and new checkouts become about 400 MB smaller.\n\nCon: Large change: scripts written for Ruby 2.x can break, and users who download the repository must get the binaries from a release instead.",
+  "title": "Replace the end-of-life bundled Rubies",
+  "status": "pending",
+  "tags": [
+    "followup",
+    "optional"
+  ],
+  "agent": "default",
+  "responsible": "demo",
+  "blocked_by": [
+    1
+  ],
+  "created_by": {
+    "kind": "agent",
+    "name": "default",
+    "task": 1
+  },
+  "created": "2026-12-22T22:59:25Z",
+  "modified": "2026-12-22T22:59:25Z"
+}
