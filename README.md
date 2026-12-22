@@ -4,32 +4,32 @@ Ruby Ship
 
 [![Join the chat at https://gitter.im/stephan-nordnes-eriksen/ruby_ship](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/stephan-nordnes-eriksen/ruby_ship?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-Portable MRI Ruby environment on any platform, with any version of MRI Ruby! No need to install Ruby on a computer to use it any more! 
+Ruby Ship is a portable MRI Ruby environment for all platforms and all versions of MRI Ruby. It is not necessary to install Ruby on the computer.
 
-The goal of Ruby Ship is to have a single folder containing Ruby, which is portable on all platforms. You can put this folder wherever you like and still be able to use the Ruby version on it. Put it on a USB stick if you like for all your Ruby-on-the-go needs!
+The goal of Ruby Ship is to have one folder that contains Ruby and that is portable on all platforms. You can put this folder in any location and use the Ruby version in it. For example, you can put it on a USB stick.
 
-This is very usefull when developing Ruby applications when your target audience do not have Ruby installed, and you do not want to bother with installing Ruby for them.
+Ruby Ship is useful when you develop Ruby applications for users who do not have Ruby. It is not necessary to install Ruby for these users.
 
-With Ruby Ship you can copy the entire folder into your project and use the wrappers supplied to make any ruby script run.
+You can copy the full folder into your project. Then use the supplied wrappers to run any Ruby script.
 
-Ruby Ship comes with tools to compile your favourite Ruby version too! This way, you are not stuck with the binaries that Ruby Ship happens to come with. 
+Ruby Ship also has tools to compile a different Ruby version. Thus, you can use Ruby versions other than the supplied binaries.
 
 
 
-## Install:
+## Installation:
 
-- Step 1: Download this repository
+- Step 1: Download this repository.
 
-- Step 2: Put the bin folder wherever you want it.
+- Step 2: Put the `bin` folder in the location that you want.
 
-- Step 3: Use the ruby_ship wrappers as you would use the normal ruby command.
+- Step 3: Use the ruby_ship wrappers in the same way as the usual `ruby` command.
 
-- Step 4: Party, Celebrate, and Contribute to Ruby Ship!
+- Step 4: Celebrate, and contribute to Ruby Ship!
 
 
 ## Usage:
 
-In a command line environment:
+In a command line environment, use one of these commands:
 ```
 path/to/bin/ruby_ship.sh [your normal ruby args]
 ```
@@ -37,34 +37,38 @@ path/to/bin/ruby_ship.sh [your normal ruby args]
 path/to/bin/ruby_ship.bat [your normal ruby args]
 ```
 
-Example
+Example:
 
 ```
 path/to/bin/ruby_ship.bat -e "puts 'Ruby Ship works!'"
 ```
 
-To use gem command:
+To use the `gem` command:
 ```
 path/to/bin/ruby_ship_gem.sh [your normal gem args]
 ```
 
-Example
+Example:
 
 ```
 path/to/bin/ruby_ship_gem.sh list
 ```
 
 
-## Current pre-bundled versions of Ruby:
+## Supplied versions of Ruby:
 
-- Windows: 2.1.2p95 - Working
-- Darwin (aka. OSx): 2.3.1p112 - Working
-- Linux (Ubuntu): 2.1.2p95 - Working
-- More platforms coming. 
+- Windows: 2.1.2p95 - Operates correctly
+- Darwin (also known as OSx): 2.3.1p112 - Operates correctly
+- Linux (Ubuntu): 2.1.2p95 - Operates correctly
+- We will add more platforms.
 
-## Building other ruby version
+## How to build a different Ruby version
 
-Getting a new version of ruby is super-easy! Go to https://www.ruby-lang.org/en/downloads/ and download the **tar.gz** you desire. Then run the following command. 
+It is easy to get a new version of Ruby:
+
+1. Go to https://www.ruby-lang.org/en/downloads/.
+2. Download the **tar.gz** file of the version that you want.
+3. Run this command:
 
 ```
 #For *nix
@@ -72,44 +76,51 @@ Getting a new version of ruby is super-easy! Go to https://www.ruby-lang.org/en/
 ```
 
 
- **(Windows build script is currently broken)**
- Building for windows requires the use of [ruby one click installer](https://github.com/oneclick/rubyinstaller/). See [issue 3](https://github.com/stephan-nordnes-eriksen/ruby_ship/issues/3) for explanation and how to build other versions on windows.
+**(The Windows build script does not operate at this time.)**
+
+To build for Windows, you must have the [ruby one click installer](https://github.com/oneclick/rubyinstaller/). [Issue 3](https://github.com/stephan-nordnes-eriksen/ruby_ship/issues/3) tells you how to build other versions on Windows.
 ```
-::For windows
-::CURRENTLY BROKEN *sad-face* /tools/ruby_ship_build.bat path/to/source/ruby-X.Y.Z.tar.gz
+::For Windows
+::THIS COMMAND DOES NOT OPERATE AT THIS TIME: /tools/ruby_ship_build.bat path/to/source/ruby-X.Y.Z.tar.gz
 ```
 
-**OSx specific:**
-On OSx you have to relink quite a few dylibs to make it truly portable. This can be done by the supplied `auto_relink_dylib.rb`. This script will copy all needed dylibs into ruby_ship and then relink them, recursively adding any deeper dependencies. It is the only way to make ruby truly portable on the OSx platform. It is important that this script is run from the root of the directory, or else there will be mismatches of the directories.
+**Only for OSx:**
+
+On OSx, you must relink many dylibs to make Ruby fully portable. Use the supplied script `auto_relink_dylib.rb` to do this. The script copies all the necessary dylibs into ruby_ship and relinks them. It also adds the dependencies of each dylib recursively. This is the only way to make Ruby fully portable on the OSx platform.
+
+Run this script from the root of the directory. If you do not, the directories will not match.
 
 ```
 ruby tools/auto_relink_dylibs.rb
-#This can possibly be run with bin/ruby_ship.sh in stead of ruby, but I would advice against it as it will modify itself.
+#It is possibly satisfactory to use bin/ruby_ship.sh as an alternative to ruby.
+#But we do not recommend this, because the script will change the Ruby that runs it.
 ```
 
-Thats it!
+The procedure is complete.
 
-Now you can use your ruby_ship.sh/.bat with your newly compiled ruby version! The best part is: You can copy this environment (the entire folder) wherever you want, and it will still work! Ship it with your product, place it on a USB, or do whatever you want with it! No need to install ruby ever again!
+You can now use `ruby_ship.sh` or `ruby_ship.bat` with the Ruby version that you compiled. You can copy this environment (the full folder) to any location, and it will continue to operate. For example, you can supply it with your product or put it on a USB stick. It is not necessary to install Ruby again.
 
-Note: You must compile ruby using ruby\_ship\_build on the platform you want to use this on, but only once :)
+Note: You must compile Ruby with ruby\_ship\_build on the platform where you want to use it. You must do this only one time.
 
-## Building requirements
+## Build requirements
 
-To build on *nix you need to have the following:
+To build on *nix, you must have these items:
 
 - Build tools
-- (Maybe others. TBA)
+- Other items are possibly necessary. We will add them to this list.
 
 Darwin:
 	`brew install libffi`
 	
 
-To build on windows you need to have the following:
+To build on Windows, you must have these items:
 
-- **7-zip with command line tools**. Remember to add to PATH variable (http://www.7-zip.org/)
-- **nmake**. nmake comes bundled with any version of Visual Studio (http://www.visualstudio.com/) _NB: install to default location, or the script won't work_
+- **7-zip with command line tools** (http://www.7-zip.org/). Add it to the PATH variable.
+- **nmake**. All versions of Visual Studio include nmake (http://www.visualstudio.com/). _NB: Install Visual Studio in the default location. If you do not, the script will not operate._
 
-## Questions, suggestions, and general enquiries can be submitted as issues on the repo!
+## Questions and suggestions
+
+To ask a question or make a suggestion, open an issue on the repository.
 
 ## License:
 
@@ -117,8 +128,8 @@ MIT
 
 ## TODO:
 
-- Binary for all platforms (compiling from source. Just run the ruby\_ship\_compiler on your platform)
-- Interactive build tool that prompts you with different ruby versions.
-- Online builder that downloads the ruby source and runs compile on it for you
-- Online repo of multiple binaries for download (so you can choose ruby version without building yourself, and not download all of them at once)
-- More awesome stuff
+- Supply binaries for all platforms. To compile from source, run the ruby\_ship\_compiler on your platform.
+- Make an interactive build tool that shows you the different Ruby versions and lets you select one.
+- Make an online builder that downloads the Ruby source and compiles it for you.
+- Make an online repository of binaries. Then you can select and download one Ruby version, and it is not necessary to build it.
+- Add more good features.
