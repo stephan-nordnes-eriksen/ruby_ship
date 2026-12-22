@@ -1,0 +1,18 @@
+{
+  "id": 3,
+  "description": "Update the readme in the repository root to follow ASD-STE100 text style. Change only the prose and the code block comments. Keep code, commands and technical names unchanged.",
+  "title": "Update README to ASD-STE100 style",
+  "status": "pending",
+  "tags": [
+    "docs",
+    "style"
+  ],
+  "agent": "default",
+  "responsible": "demo",
+  "created_by": {
+    "kind": "user",
+    "name": "demo"
+  },
+  "created": "2026-12-22T22:57:11Z",
+  "modified": "2026-12-22T22:57:11Z"
+}
