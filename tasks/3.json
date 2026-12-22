@@ -2,7 +2,7 @@
   "id": 3,
   "description": "Update the readme in the repository root to follow ASD-STE100 text style. Change only the prose and the code block comments. Keep code, commands and technical names unchanged.",
   "title": "Update README to ASD-STE100 style",
-  "status": "pending",
+  "status": "review",
   "tags": [
     "docs",
     "style"
@@ -10,10 +10,23 @@
   "agent": "default",
   "responsible": "demo",
   "auto_start": true,
+  "annotations": [
+    "The worktree has changes that are not committed. tm does not push them. Commit them or remove them."
+  ],
+  "base": "origin/main",
+  "base_commit": "e38d6c406151e7c558284f2e60f2cb2ced598388",
+  "session": "5b097a4a-d5eb-40ce-9ada-6f4b11052fd1",
+  "pr": "https://github.com/stephan-nordnes-eriksen/ruby_ship/pull/23",
   "created_by": {
     "kind": "user",
     "name": "demo"
   },
   "created": "2026-12-22T22:57:11Z",
-  "modified": "2026-12-22T22:57:15Z"
+  "modified": "2026-12-22T23:00:50Z",
+  "runtime": {
+    "review_since": "2026-12-22T23:00:50Z",
+    "check": "failed",
+    "actions": "failed",
+    "actions_commit": "105890b4d9e5022bed3f43e459260e022c4ab274"
+  }
 }

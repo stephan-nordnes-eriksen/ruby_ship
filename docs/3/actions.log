@@ -1,0 +1,6 @@
+tm: construct started at 2026-12-23 00:00:35 on commit 105890b4d9e5022bed3f43e459260e022c4ab274.
+00:00:37 construct run: note: the work tree has changes that are not in a commit. The jobs use only the commit 105890b4d9e5
+00:00:37 construct run: note: GOMODCACHE, GOCACHE, STATICCHECK_CACHE of env are in /construct-cache. Remove them from the configuration file: then they are in the cache volume /construct-volume, which is approximately 3 times faster for a Go build
+00:00:37 construct run: the commit 105890b4d9e5 has no file or directory .github/workflows
+
+tm: exit status 1

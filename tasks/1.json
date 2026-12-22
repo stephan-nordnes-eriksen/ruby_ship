@@ -2,7 +2,7 @@
   "id": 1,
   "description": "Review the whole repository for ways to modernise it. Start with an overview to identify the most worthwhile areas. Apply the safe changes and report the rest.",
   "title": "Modernise the whole repository",
-  "status": "pending",
+  "status": "active",
   "tags": [
     "modernise",
     "refactor",
@@ -11,10 +11,16 @@
   "agent": "default",
   "responsible": "demo",
   "auto_start": true,
+  "base": "origin/main",
+  "base_commit": "e38d6c406151e7c558284f2e60f2cb2ced598388",
+  "session": "100cc12b-ca49-42d7-aac0-b025fbfdf047",
   "created_by": {
     "kind": "user",
     "name": "demo"
   },
   "created": "2026-12-22T22:48:25Z",
-  "modified": "2026-12-22T22:48:30Z"
+  "modified": "2026-12-22T22:48:48Z",
+  "runtime": {
+    "pid": 46861
+  }
 }

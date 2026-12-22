@@ -1,0 +1,23 @@
+{"time":"2026-12-22T23:49:49.541662+01:00","task":1,"action":"first run","tool":"Bash","command":"git log","detail":"git log --oneline","ms":4777,"result":"ok"}
+{"time":"2026-12-22T23:49:55.58086+01:00","task":1,"action":"first run","tool":"Bash","command":"for","detail":"for f in …","ms":524,"result":"ok"}
+{"time":"2026-12-22T23:49:57.491533+01:00","task":1,"action":"first run","tool":"Bash","command":"for","detail":"for f in ruby_ship.sh ruby_ship_gem.sh ruby_ship.bat ruby_ship_bundle.bat ruby_ship_bundler.bat ruby_ship_ri.bat … … …","ms":2940,"result":"ok"}
+{"time":"2026-12-22T23:50:08.67339+01:00","task":1,"action":"first run","tool":"Bash","command":"pwd","detail":"pwd","ms":5042,"result":"ok"}
+{"time":"2026-12-22T23:50:49.030397+01:00","task":1,"action":"first run","tool":"Bash","command":"git log","detail":"git log -3 … -p … --stat","ms":14402,"result":"ok"}
+{"time":"2026-12-22T23:50:51.425503+01:00","task":1,"action":"first run","tool":"Bash","command":"git ls-files","detail":"git ls-files","ms":23920,"result":"ok"}
+{"time":"2026-12-22T23:51:21.574224+01:00","task":1,"action":"first run","tool":"Bash","command":"docker ps","detail":"docker ps","ms":621,"result":"ok"}
+{"time":"2026-12-22T23:52:45.312032+01:00","task":1,"action":"first run","tool":"Bash","command":"set","detail":"set -e","ms":1828,"result":"ok"}
+{"time":"2026-12-22T23:53:09.255003+01:00","task":1,"action":"first run","tool":"Bash","command":"-d","detail":"-d …","ms":108457,"result":"ok"}
+{"time":"2026-12-22T23:53:10.401096+01:00","task":1,"action":"first run","tool":"Bash","command":"ruby","detail":"ruby tools/link_checker.rb","ms":182194,"result":"ok"}
+{"time":"2026-12-22T23:58:39.35363+01:00","task":3,"action":"first run","tool":"Bash","command":"git log","detail":"git log --oneline","ms":1372,"result":"ok"}
+{"time":"2026-12-22T23:56:22.445059+01:00","task":1,"action":"first run","tool":"Bash","command":"perl","detail":"perl -p… -e … tools/ruby_ship_build.sh","ms":120402,"result":"ok","bg":true}
+{"time":"2026-12-22T23:58:25.256258+01:00","task":1,"action":"first run","tool":"Bash","command":"-d","detail":"-d …","ms":1216,"result":"ok"}
+{"time":"2026-12-22T23:58:31.226014+01:00","task":1,"action":"first run","tool":"Bash","command":"-d","detail":"-d …","ms":610,"result":"ok"}
+{"time":"2026-12-22T23:58:43.339962+01:00","task":3,"action":"first run","tool":"Bash","command":"file","detail":"file README.md","ms":4076,"result":"ok"}
+{"time":"2026-12-22T23:59:06.969762+01:00","task":3,"action":"first run","tool":"Bash","command":"cat","detail":"cat '$TMPDIR/e.py'","ms":703,"result":"ok"}
+{"time":"2026-12-22T23:59:10.768062+01:00","task":3,"action":"first run","tool":"Bash","command":"git commit","detail":"git commit -qm … --trailer …","ms":607,"result":"ok"}
+{"time":"2026-12-22T23:59:22.976615+01:00","task":3,"action":"first run","tool":"Bash","command":"git diff","detail":"git diff --name-only","ms":3295,"result":"ok"}
+{"time":"2026-12-22T23:58:44.362303+01:00","task":1,"action":"first run","tool":"Bash","command":"cd","detail":"cd …","ms":13888,"result":"ok"}
+{"time":"2026-12-22T23:59:02.919994+01:00","task":1,"action":"first run","tool":"Bash","command":"git add","detail":"git add README.md .gitignore .github tools … … bin/shipyard/launch.sh bin/shipyard/cacerts.pem …","ms":2566,"result":"ok"}
+{"time":"2026-12-22T23:59:03.021173+01:00","task":1,"action":"first run","tool":"mcp__tm__run_actions","ms":3787,"result":"error","reason":"the files of act in the worktree differ from the base ("}
+{"time":"2026-12-22T23:59:09.700353+01:00","task":1,"action":"first run","tool":"Bash","command":"git check-ignore","detail":"git check-ignore -v bin/shipyard/launch.sh","ms":600,"result":"ok"}
+{"time":"2026-12-22T23:59:29.764137+01:00","task":1,"action":"first run","tool":"Bash","command":"-d","detail":"-d …","ms":21649,"result":"ok"}

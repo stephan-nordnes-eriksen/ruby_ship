@@ -1,0 +1,58 @@
+{"time":"2026-12-22T22:43:48Z","kind":"model","ms":4623,"action":"check"}
+{"time":"2026-12-22T22:43:55Z","kind":"model","ms":5769,"action":"init_setup"}
+{"time":"2026-12-22T22:47:21Z","kind":"model","ms":5993,"action":"assist","hedge":"one request"}
+{"time":"2026-12-22T22:48:02Z","kind":"model","ms":3375,"action":"task_rewrite"}
+{"time":"2026-12-22T22:48:11Z","kind":"model","ms":3922,"action":"assist","hedge":"one request"}
+{"time":"2026-12-22T22:48:48Z","kind":"setup","ms":18360,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:49:47Z","kind":"model","ms":5896,"action":"assist","hedge":"one request"}
+{"time":"2026-12-22T22:49:47Z","kind":"startup","ms":58340,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:49:49Z","kind":"model","ms":2078,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:49:56Z","kind":"model","ms":4840,"action":"overlap"}
+{"time":"2026-12-22T22:50:37Z","kind":"model","ms":5457,"action":"assist","hedge":"one request"}
+{"time":"2026-12-22T22:50:44Z","kind":"model","ms":4130,"action":"overlap"}
+{"time":"2026-12-22T22:50:51Z","kind":"bash","ms":5042,"command":"pwd","calls":1,"call_ms":5042,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:50:51Z","kind":"git","ms":4231,"command":"git log","calls":1,"call_ms":4777,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:50:51Z","kind":"other tools","ms":1496,"calls":1,"call_ms":4446,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:50:51Z","kind":"mcp","ms":1483,"calls":1,"call_ms":4397,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:50:51Z","kind":"model","ms":46163,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:50:51Z","kind":"bash","ms":3465,"command":"for","calls":2,"call_ms":3465,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:50:53Z","kind":"model","ms":3641,"action":"overlap_deep"}
+{"time":"2026-12-22T22:51:52Z","kind":"model","ms":6228,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:51:52Z","kind":"bash","ms":621,"command":"docker ps","calls":1,"call_ms":621,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:51:52Z","kind":"git","ms":6003,"command":"git log","calls":1,"call_ms":14402,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:51:52Z","kind":"git","ms":17916,"command":"git ls-files","calls":1,"call_ms":23920,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:52:53Z","kind":"model","ms":83105,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:52:53Z","kind":"mcp","ms":10,"calls":1,"call_ms":10,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:52:53Z","kind":"bash","ms":1828,"command":"set","calls":1,"call_ms":1828,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:54:09Z","kind":"model","ms":22114,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:54:09Z","kind":"bash","ms":1146,"command":"-d","task":1,"action":"first run"}
+{"time":"2026-12-22T22:55:27Z","kind":"bash","ms":53655,"command":"ruby","task":1,"action":"first run"}
+{"time":"2026-12-22T22:55:27Z","kind":"bash","ms":53655,"command":"-d","calls":1,"call_ms":108457,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:56:20Z","kind":"model","ms":5087,"action":"assist","hedge":"one request"}
+{"time":"2026-12-22T22:56:33Z","kind":"model","ms":3003,"action":"task_rewrite"}
+{"time":"2026-12-22T22:56:51Z","kind":"model","ms":4989,"action":"assist","hedge":"one request"}
+{"time":"2026-12-22T22:56:52Z","kind":"bash","ms":74882,"command":"ruby","calls":1,"call_ms":182194,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:56:52Z","kind":"model","ms":9848,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:56:58Z","kind":"model","ms":4959,"action":"overlap"}
+{"time":"2026-12-22T22:57:39Z","kind":"setup","ms":23873,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:58:37Z","kind":"startup","ms":57912,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:58:40Z","kind":"model","ms":1390,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:58:40Z","kind":"git","ms":1372,"command":"git log","calls":1,"call_ms":1372,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:58:57Z","kind":"bash","ms":122162,"command":"perl","calls":1,"call_ms":120402,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:58:57Z","kind":"model","ms":19684,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:58:57Z","kind":"other tools","ms":189,"calls":1,"call_ms":375,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:59:41Z","kind":"bash","ms":4076,"command":"file","calls":1,"call_ms":4076,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:59:41Z","kind":"bash","ms":703,"command":"cat","calls":1,"call_ms":703,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:59:41Z","kind":"git","ms":607,"command":"git commit","calls":1,"call_ms":607,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:59:41Z","kind":"mcp","ms":90,"calls":2,"call_ms":90,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:59:41Z","kind":"git","ms":3295,"command":"git diff","calls":1,"call_ms":3295,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:59:41Z","kind":"model","ms":51874,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:59:56Z","kind":"model","ms":15605,"task":3,"action":"first run"}
+{"time":"2026-12-22T22:59:58Z","kind":"bash","ms":29134,"command":"perl","task":1,"action":"first run"}
+{"time":"2026-12-22T22:59:58Z","kind":"mcp","ms":7110,"calls":5,"call_ms":13994,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:59:58Z","kind":"model","ms":33800,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:59:58Z","kind":"git","ms":1334,"command":"git add","calls":1,"call_ms":2566,"task":1,"action":"first run"}
+{"time":"2026-12-22T22:59:58Z","kind":"ci","ms":2554,"calls":1,"call_ms":3787,"task":1,"action":"first run"}
+{"time":"2026-12-22T23:00:34Z","kind":"check","ms":36922,"task":3,"action":"first run"}
+{"time":"2026-12-22T23:00:39Z","kind":"ci","ms":4979,"task":3,"action":"first run"}
+{"time":"2026-12-22T23:00:46Z","kind":"delivery","ms":7607,"task":3,"action":"first run"}
