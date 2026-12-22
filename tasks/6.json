@@ -1,0 +1,22 @@
+{
+  "id": 6,
+  "description": "tools/ruby_ship_build.bat is broken (README.md says so): it needs Visual Studio 2010 and Unix commands, and it writes unquoted wrappers over the fixed ones in bin/. Replace it with a small PowerShell script that takes the path of a RubyInstaller .7z archive (without DevKit) and extracts it into bin/shipyard/win_ruby. Do not generate the wrappers: they are static files. Add a windows-latest job to .github/workflows/build.yml that runs the script, then bin\\ruby_ship.bat tools/implementation_tests.rb from a folder with a space in its name. Update README.md.\n\n## Optional follow-up\n\nThis task is optional: the work is useful, but not necessary. If the con is more important than the pro, delete the task.\n\nPro: Windows users can change the Ruby version again, and the Windows wrappers get a test.\n\nCon: One more CI job and a script to maintain. It can only be tested on Windows.",
+  "title": "Replace the broken Windows build script",
+  "status": "pending",
+  "tags": [
+    "followup",
+    "optional"
+  ],
+  "agent": "default",
+  "responsible": "demo",
+  "blocked_by": [
+    1
+  ],
+  "created_by": {
+    "kind": "agent",
+    "name": "default",
+    "task": 1
+  },
+  "created": "2026-12-22T22:59:28Z",
+  "modified": "2026-12-22T22:59:28Z"
+}
